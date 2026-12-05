@@ -1,0 +1,102 @@
+{
+  "TCS": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/TCS_NS.parquet",
+    "sha256": "def76bea99d9305eda9b00ea03aa35ed1f88ab863f8238f14dabbc7f5180972c",
+    "bytes": 287154
+  },
+  "INFY": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/INFY_NS.parquet",
+    "sha256": "1e17e7e18a00c8d51341375cda205c1c19d7562a56b2778c1aa5511e6fd89af6",
+    "bytes": 381111
+  },
+  "WIPRO": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/WIPRO_NS.parquet",
+    "sha256": "fce8131dcbabeebaaabe4cf2b4c8264927e499301f606a9a2963fcaf0c4d2c7a",
+    "bytes": 369137
+  },
+  "HCLTECH": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/HCLTECH_NS.parquet",
+    "sha256": "f2ff364de6b5cca16c8160adc4db3b9b3480208ba5d35dfb4f7141d72e44f3c9",
+    "bytes": 294149
+  },
+  "HDFCBANK": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/HDFCBANK_NS.parquet",
+    "sha256": "b344d45797fb9ac49f06daa68651848e336689ca1ef28eacc92d7847efcf3eb6",
+    "bytes": 370912
+  },
+  "SBIN": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/SBIN_NS.parquet",
+    "sha256": "7964ee0bb7a24a3ad4541a288b421418b3fe39bfb5d510dabd97264b6fd885b8",
+    "bytes": 375556
+  },
+  "ICICIBANK": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/ICICIBANK_NS.parquet",
+    "sha256": "d66e6ca48b7570590d332b847ac8621e4e9622fb042d33bcad4f8540c4897bee",
+    "bytes": 304025
+  },
+  "AXISBANK": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/AXISBANK_NS.parquet",
+    "sha256": "a5c89309210301128b8c94d0dd7e3ab981e009139c3bcd1652b7c27d82335e2b",
+    "bytes": 331385
+  },
+  "ITC": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/ITC_NS.parquet",
+    "sha256": "db8210d13f9bd872937f6bf05a711e6604c676b0c409a725757734cbb8d1fa1d",
+    "bytes": 370055
+  },
+  "HINDUNILVR": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/HINDUNILVR_NS.parquet",
+    "sha256": "dbd89c08a4fb161c9842080aac0a3add84cd4d118e90955047644af224fcb6e7",
+    "bytes": 357506
+  },
+  "DABUR": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/DABUR_NS.parquet",
+    "sha256": "ce366fa6e759fe66ffd595cbbe293fe0adfb0e02ee455660956e46c07e700f09",
+    "bytes": 278274
+  },
+  "BRITANNIA": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/BRITANNIA_NS.parquet",
+    "sha256": "c81286308262066061ca0c4baaf4a07de8f21f8c7094bbe4c8dba044a3526f2f",
+    "bytes": 360755
+  },
+  "RELIANCE": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/RELIANCE_NS.parquet",
+    "sha256": "4163b24c05e318335c3654f59a0b6e754ee523c70118725d7e0a2bef79821a14",
+    "bytes": 389199
+  },
+  "ONGC": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/ONGC_NS.parquet",
+    "sha256": "359ebcb61ff5cc52a4dd811dc6977aa1e5c1759bb862821cc4e55304c1390ca9",
+    "bytes": 354424
+  },
+  "NTPC": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/NTPC_NS.parquet",
+    "sha256": "387483ea18e548b013507601e87b5b0d808db2cc1cb66d5be34f99cf1ed9b5ef",
+    "bytes": 232000
+  },
+  "POWERGRID": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/POWERGRID_NS.parquet",
+    "sha256": "cf3228659a6c07bbb76954e99cd97bf9501214d692fc9103d1d591334e0cfc12",
+    "bytes": 206069
+  },
+  "TATASTEEL": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/TATASTEEL_NS.parquet",
+    "sha256": "ac3042ece305df6f515979fcd64ab6ec67807cdfc8b29b0f64e682d2baca0b2e",
+    "bytes": 383188
+  },
+  "HINDALCO": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/HINDALCO_NS.parquet",
+    "sha256": "57db7ca5583f8c94276b285c6e341aef3c4c9c9882111d3be97de11fea68e7c8",
+    "bytes": 357189
+  },
+  "JSWSTEEL": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/JSWSTEEL_NS.parquet",
+    "sha256": "706f24d95b7b24b4f202e4161fa07e59cacd10809650698244a2bb8533c0780f",
+    "bytes": 284759
+  },
+  "VEDL": {
+    "url": "https://raw.githubusercontent.com/aswinv90/indian-market-historical-data/be7951a266fecefaa28d7b8d3be3d22b329ea8a1/data/NSE/VEDL_NS.parquet",
+    "sha256": "aea9c24f5a57118bf1fa96ee878d001311a03fd757148277f3c00b355af92efc",
+    "bytes": 348279
+  }
+}

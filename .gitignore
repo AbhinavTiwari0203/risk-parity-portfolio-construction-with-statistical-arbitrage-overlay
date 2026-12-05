@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/market_snapshot.csv
+
+data/equities/
